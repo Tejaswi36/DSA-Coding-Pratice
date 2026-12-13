@@ -1,6 +1,6 @@
 class ContainsDuplicate2 {
 	public static void main(String[] args){
-		int[] nums = {1,2,3s};
+		int[] nums = {1,2,3};
 		int k = 3;
 		System.out.println(containsNearbyDuplicate(nums,k));
 	}
