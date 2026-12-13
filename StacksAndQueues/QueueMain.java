@@ -1,3 +1,4 @@
+package StacksAndQueues;
 public class QueueMain {
     public static void main(String[] args) {
         CustomQueue queue = new CustomQueue(5);

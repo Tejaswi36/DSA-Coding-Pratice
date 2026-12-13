@@ -1,3 +1,4 @@
+package StacksAndQueues;
 import java.util.*;
 class InBuiltStack{
     public static void main(String[] args){
